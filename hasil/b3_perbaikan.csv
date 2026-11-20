@@ -1,0 +1,10 @@
+Metode,Parameter,KB,Simpangan baku,Pengamatan visual
+asli,-,1.31,54.2,"sisi kanan teduh, bercak di sisi teduh samar"
+negatif,s = 255 - r,1.31,54.2,hanya membalik; KB tetap
+cerah+50,b = 50,1.31,52.9,semua naik; area terang terpotong di 255
+kontras,"a = 1,5; b = -40",1.31,77.2,kontras global naik; sisi terang jenuh
+regang,persentil 2-98,1.37,81.4,rentang penuh dipakai; sisi teduh tetap gelap
+gamma0.5,"gamma = 0,5",1.15,39.1,sisi teduh lebih cerah tetapi daun ikut pucat
+gamma1.8,"gamma = 1,8",1.62,58.0,daun lebih gelap sehingga bercak terang lebih menonjol
+ekualisasi,global,1.03,73.4,beda sisi terang-teduh justru diperkuat
+CLAHE,clip 2; tile 8,2.05,46.6,kecerahan lokal lebih rata; bercak sisi teduh lebih jelas

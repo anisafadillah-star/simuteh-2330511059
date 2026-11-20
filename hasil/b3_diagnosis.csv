@@ -1,0 +1,11 @@
+Citra,Kondisi,Rerata,Simp. baku,Min-maks,% gelap,% terang,Diagnosis,Usulan perbaikan
+teh_041.png,normal,177.7,41.8,77-222,0.0,11.4,baik,tidak perlu perbaikan berat
+teh_042.png,gelap,125.3,37.1,21-168,4.2,0.0,terlalu gelap,"gamma < 1 (mis. 0,6)"
+teh_043.png,terang,215.1,28.0,137-251,0.0,77.0,terlalu terang,"gamma > 1 (mis. 1,6)"
+teh_044.png,kontras_rendah,154.7,14.0,95-199,0.0,0.0,kontras rendah,peregangan kontras / CLAHE
+teh_045.png,bayangan,125.0,54.2,23-239,2.0,9.0,cahaya tidak merata,"CLAHE (clip 1, tile 4)"
+teh_021.png,normal,177.7,38.9,74-233,0.0,14.1,baik,tidak perlu perbaikan berat
+teh_022.png,gelap,113.7,38.1,23-156,11.0,0.0,terlalu gelap,"gamma < 1 (mis. 0,6)"
+teh_023.png,terang,204.4,26.3,128-250,0.0,70.5,terlalu terang,"gamma > 1 (mis. 1,6)"
+teh_024.png,kontras_rendah,160.5,15.4,106-195,0.0,0.0,kontras rendah,peregangan kontras / CLAHE
+teh_025.png,bayangan,127.9,54.7,23-251,1.9,11.0,cahaya tidak merata,"CLAHE (clip 1, tile 4)"

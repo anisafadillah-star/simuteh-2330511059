@@ -23,25 +23,6 @@ Sistem juga dirancang untuk menghitung persentase area bercak pada daun.
 - Pillow
 - Google Colab
 
-## Struktur Repository
-
-simuteh-2330511059/
-├── data/
-│   └── sintetis/
-├── notebook/
-│   ├── B1_lingkungan.ipynb
-│   ├── B2_citra_warna.ipynb
-│   ├── B3_histogram.ipynb
-│   ├── B4_penapisan.ipynb
-│   └── B5_praproses.ipynb
-├── src/
-│   ├── buat_dataset_sintetis.py
-│   ├── utils_cv.py
-│   └── praproses.py
-├── hasil/
-├── laporan/
-├── requirements.txt
-└── README.md
 
 ## Dataset
 
